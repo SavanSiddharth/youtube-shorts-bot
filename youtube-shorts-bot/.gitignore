@@ -1,0 +1,57 @@
+# ── Secrets & credentials ──────────────────────────────────
+.env
+*.env
+youtube_credentials.json
+client_secret.json
+youtube_cookies.txt
+service_account.json
+
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# ── Runtime output (never commit generated videos) ──────────
+sessions/
+music/
+*.mp4
+*.mp3
+*.wav
+*.srt
+*.ass
+*.jpg
+*.jpeg
+*.png
+!docs/*.png
+!docs/*.jpg
+
+# ── Logs ────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── OS ──────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ─────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Docker ──────────────────────────────────────────────────
+.dockerignore
+
+# ── Railway / deployment ─────────────────────────────────────
+.railway/

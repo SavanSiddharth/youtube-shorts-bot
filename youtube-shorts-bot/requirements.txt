@@ -1,0 +1,21 @@
+# Telegram bot
+python-telegram-bot==21.3
+
+# HTTP
+requests==2.31.0
+
+# Google / YouTube Data API v3
+google-api-python-client==2.126.0
+google-auth==2.29.0
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+
+# Computer vision (smart crop)
+opencv-python-headless==4.9.0.80
+numpy==1.26.4
+
+# Video download
+yt-dlp==2024.5.27
+
+# Face tracking (optional — graceful fallback to saliency if unavailable)
+mediapipe==0.10.14
